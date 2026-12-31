@@ -2,14 +2,13 @@
 
   # Seth Gonzales | Full Stack Developer
 
-</div>
-
 <div align="center" >
   
   [![Linkedin: seth-gonzales](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/seth-gonzales/)](https://www.linkedin.com/in/seth-gonzales/) &nbsp;&nbsp;
   [![Gmail Badge](https://img.shields.io/badge/Gmail-red?style=flat-square&logo=gmail&logoColor=white)](mailto:sethgonzales157@gmail.com?subject=Hello%20Seth!) &nbsp;&nbsp;
   [![GitHub sethgonzales](https://img.shields.io/github/followers/sethgonzales?label=follow&style=social)](https://github.com/sethgonzales)
 
+</div>
 </div>
 
 ## :fire: My Stats :
