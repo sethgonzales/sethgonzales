@@ -4,9 +4,6 @@
 
 </div>
 
-## :wave: About Me!
-I am passionate about continual growth and finding new opportunities to learn. As a former chemistry educator, I carry strong communication skills and hold endless facts about science. Let's connect!
-
 <div align="center" >
   
   [![Linkedin: seth-gonzales](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/seth-gonzales/)](https://www.linkedin.com/in/seth-gonzales/) &nbsp;&nbsp;
